@@ -3,7 +3,7 @@
 Economics graduate interested in **Quantitative Macroeconomics**, **Econometrics**, **Game Theory**, and **Economic Growth & Development**.
 
 ### Education
-- **MSc in Economics** — Barcelona School of Economics (2021–2022)
+- **MSc in Economics** — Barcelona School of Economics (2021–2022, GPA: 7.8/10)
 - **BSc in Economics** — University of Padova (2018–2021, *110/110 cum laude*)
 
 ### Technical Tools
